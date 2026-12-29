@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.osamasla.twa",
+      "sha256_cert_fingerprints": [
+        "87:30:CC:D0:42:7A:61:42:8A:5E:D9:42:B5:4E:DC:9A:39:6E:A3:DE:B3:13:AA:75:E1:90:A9:1F:DB:09:BA:17"
+      ]
+    }
+  }
+]
