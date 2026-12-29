@@ -8,5 +8,15 @@
         "87:30:CC:D0:42:7A:61:42:8A:5E:D9:42:B5:4E:DC:9A:39:6E:A3:DE:B3:13:AA:75:E1:90:A9:1F:DB:09:BA:17"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.osamasla.ranemmu_lilrab",
+      "sha256_cert_fingerprints": [
+        "18:94:B7:7D:6C:B9:D8:64:D8:6C:8F:F6:16:A8:14:8C:00:4C:B5:2C:1A:37:2A:B9:A3:09:D1:A1:B1:64:10:05"
+      ]
+    }
   }
 ]
